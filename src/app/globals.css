@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #151a17;
+  --muted: #5d665f;
+  --paper: #fbfcfa;
+  --paper-strong: #ffffff;
+  --line: #d9ded8;
+  --moss: #216251;
+  --moss-soft: #e5f0eb;
+  --tide: #14748c;
+  --tide-soft: #e3f1f4;
+  --ember: #c84f2f;
+  --ember-soft: #f8e8e0;
+  --sun: #e0b43a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--ink);
+  background:
+    linear-gradient(90deg, rgba(21, 26, 23, 0.035) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(21, 26, 23, 0.03) 1px, transparent 1px),
+    radial-gradient(circle at 12% 18%, rgba(33, 98, 81, 0.1), transparent 28%),
+    radial-gradient(circle at 84% 22%, rgba(200, 79, 47, 0.08), transparent 26%),
+    var(--paper);
+  background-size: 42px 42px, 42px 42px, auto, auto, auto;
+  font-family: var(--font-display), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  color: var(--paper-strong);
+  background: var(--moss);
+}
+
+.section-shell {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: var(--ember);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.hero-image-mask {
+  mask-image: linear-gradient(90deg, transparent 0%, black 24%, black 74%, transparent 100%);
+}
+
+.project-visual {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.32)),
+    linear-gradient(135deg, var(--accent-soft), rgba(255, 255, 255, 0.1));
+}
+
+.reveal {
+  animation: reveal 760ms ease both;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 720px) {
+  .section-shell {
+    width: min(100% - 28px, 1120px);
+  }
+}
