@@ -45,8 +45,8 @@ export function Hero() {
               <Download size={18} />
             </a>
           </div>
-          <p className="mt-5 inline-flex items-center gap-2 text-sm text-ink/65">
-            <MapPin size={16} />
+          <p className="mt-20 inline-flex translate-y-10 items-center gap-2 text-sm text-ink/65">
+            <MapPin size={20} />
             {profile.location}
           </p>
         </div>
@@ -59,7 +59,9 @@ export function Hero() {
               style={{ animationDelay: `${index * 90}ms` }}
             >
               <p className="text-3xl font-black">{metric.value}</p>
-              <p className="mt-2 text-sm leading-5 text-ink/68">{metric.label}</p>
+              <p className="mt-2 text-sm leading-5 text-ink/68">
+                {metric.label}
+              </p>
             </div>
           ))}
         </div>

@@ -12,7 +12,7 @@ export const profile = {
   headline:
     "I build full-stack products, AI workflows, and reliable systems that turn messy real-world problems into usable software.",
   summary:
-    "Computer Science student at UMass Amherst in the Commonwealth Honors College with five internships across software engineering, AI, fintech, and IT. I care about building useful products, learning quickly, and communicating technical ideas clearly.",
+    "Computer Science student at UMass Amherst in the Honors College with five internships across software engineering, AI, fintech, and IT. I care about building useful products, learning quickly, and communicating technical ideas clearly.",
   location: "Greater Boston Area",
   email: "skiyani109@gmail.com",
   resumePath:
@@ -36,12 +36,12 @@ export const metrics: Metric[] = [
     label: "internships secured across software, AI, fintech, and IT",
   },
   {
-    value: "8K+",
-    label: "LLM chat logs processed weekly in a compliance workflow",
-  },
-  {
     value: "400+",
     label: "students supported through RA and career development work",
+  },
+  {
+    value: "8K+",
+    label: "LLM chat logs processed weekly in a compliance workflow",
   },
   {
     value: "60K",
@@ -52,7 +52,7 @@ export const metrics: Metric[] = [
 export const aboutHighlights = [
   "Current Software Engineer intern at Liberty Mutual working in a large-scale engineering environment.",
   "Built AI and ML systems at Best Egg using Whisper, AWS S3, Zendesk APIs, OpenAI APIs, and Pytest.",
-  "Completed an honors thesis comparing AI-powered and traditional search systems with retrieval metrics.",
+  "Completed an honors thesis comparing AI-powered and traditional search systems, evaluated with retrieval metrics.",
   "Led student-facing programs through GDSC, RA, and CICS Career Developer roles.",
 ];
 
@@ -194,7 +194,14 @@ export const experiences: Experience[] = [
       "Engineered a secondary LLM detection layer to identify sensitive data exposure in real time.",
       "Improved reliability through modular OOP design, version control practices, and automated testing with Pytest.",
     ],
-    skills: ["Python", "AWS S3", "OpenAI APIs", "Whisper", "Zendesk API", "Pytest"],
+    skills: [
+      "Python",
+      "AWS S3",
+      "OpenAI APIs",
+      "Whisper",
+      "Zendesk API",
+      "Pytest",
+    ],
     featured: true,
   },
   {
@@ -329,7 +336,14 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "AI / Data",
-    skills: ["OpenAI APIs", "Whisper", "Embeddings", "RAG", "Pytest", "Matplotlib"],
+    skills: [
+      "OpenAI APIs",
+      "Whisper",
+      "Embeddings",
+      "RAG",
+      "Pytest",
+      "Matplotlib",
+    ],
   },
   {
     title: "Cloud / APIs",
